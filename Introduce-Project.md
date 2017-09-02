@@ -1,4 +1,4 @@
-##소개
+## 소개
 ### 프로젝트 명
 realm-cocoa
 
@@ -10,16 +10,16 @@ Swift / Objective-C
 
 
 ##사용법
-###1. Playground
+### 1. Playground
 
-###2. Simple
+### 2. Simple
 
-###3. TableView
+### 3. TableView
 
-###4. GroupedTableView
+### 4. GroupedTableView
 
-###5. Migration
+### 5. Migration
 
-###6. Encryption
+### 6. Encryption
 
-###7. Backlink
+### 7. Backlink
