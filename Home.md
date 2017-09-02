@@ -1,8 +1,7 @@
-```
-fun a(){
+## OSS_TestProject
 
+```
+fun start(){
+ print("hello")
 }
-Welcome to the OSS_Practice wiki!
 ```
-
-## hello World!
